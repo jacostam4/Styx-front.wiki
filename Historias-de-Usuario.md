@@ -11,7 +11,7 @@
 | [HU‐007](HU‐007) | Registrarme en la tienda | Como visitante, quiero poder crear una cuenta con mis datos personales para guardar mis pedidos e información de contacto. | Frontend Developer |
 | [HU‐008](HU‐008) | Iniciar sesión | Como usuario, quiero iniciar sesión con mis credenciales para acceder a mis datos y realizar compras. | Frontend Developer |
 | [HU‐009](HU‐009) | Cerrar sesión | Como usuario, quiero cerrar mi sesión para mantener la seguridad de mi cuenta. | Frontend Developer |
-| [](HU-010) | Ver perfil de usuario | Como usuario autenticado, quiero ver y editar mi información personal (nombre, dirección, correo, teléfono) para mantener mis datos actualizados. | Frontend Developer |
+| [HU‐010](HU‐010) | Ver perfil de usuario | Como usuario autenticado, quiero ver y editar mi información personal (nombre, dirección, correo, teléfono) para mantener mis datos actualizados. | Frontend Developer |
 | [HU‐011](HU‐011) | Gestionar direcciones de envío | Como usuario autenticado, quiero guardar y editar direcciones para agilizar el proceso de compra. | Frontend Developer |
 | [HU‐012](HU‐012) | Ver historial de pedidos | Como usuario autenticado, quiero ver mis pedidos anteriores con su fecha, estado y total para hacer seguimiento. | Frontend Developer |
 | [HU‐013](HU‐013) | Ver detalle de pedido | Como usuario autenticado, quiero ver el detalle de un pedido específico (productos, cantidades, estado, factura) para confirmar la compra realizada. | Frontend Developer |
