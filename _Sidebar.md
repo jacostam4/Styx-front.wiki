@@ -1,3 +1,3 @@
 # 🧭 Navegación
 
-- [[STYX]]  <!-- Página Home -->
+- [[🛹 STYX eCommerce – Frontend (React   Stylish Template)]]  <!-- Página Home -->
