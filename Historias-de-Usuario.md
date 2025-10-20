@@ -2,7 +2,7 @@
 
 | **Código** | **Nombre** | **Descripción** | **Responsable** |
 |-------------|-------------|-----------------|-----------------|
-| [HU-001](HU-001) | Visualizar productos en el inicio | Como visitante, quiero ver los productos destacados y promociones en la página de inicio para conocer las novedades de la tienda. | Frontend Developer |
+| [HU‐001](HU‐001) | Visualizar productos en el inicio | Como visitante, quiero ver los productos destacados y promociones en la página de inicio para conocer las novedades de la tienda. | Frontend Developer |
 | [HU-002](HU-002) | Ver catálogo completo | Como visitante, quiero visualizar todos los productos disponibles con filtros por categoría, talla y precio para encontrar fácilmente lo que busco. | Frontend Developer |
 | [HU-003](HU-003) | Ver detalle de producto | Como visitante, quiero ver la descripción, imágenes, precio y tallas disponibles de un producto para decidir si lo compro. | Frontend Developer |
 | [HU-004](HU-004) | Agregar productos al carrito | Como visitante, quiero agregar productos al carrito para luego poder revisarlos antes de comprar. | Frontend Developer |
