@@ -1,4 +1,4 @@
 # 🧭 Navegación
 
 - [[🛹 STYX eCommerce – Frontend (React   Stylish Template)]]  <!-- Página Home -->
-- [[HISTORIAS DE USUARIO]]  <!-- Página Home -->
+- [[Historias de Usuario]]  <!-- Descripción historias de usuario -->
